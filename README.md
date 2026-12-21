@@ -132,6 +132,14 @@ flowchart TB
     class S3EP,ECRAPI,ECRDKR,LOGS,SM,SSMEP,XRAYEP endpoint;
 ```
 
+## DevSecOps architecture
+
+End-to-end CI/CD, security scanning (Trivy SARIF + ECR Scan-on-Push), Terraform policy gates, OIDC federation, and zero-trust delivery boundary:
+
+![DevSecOps Architecture](docs/img/devsecops-architecture.png)
+
+*[View scalable SVG version](docs/img/devsecops-architecture.svg)*
+
 ## Repository layout
 
 ```text
