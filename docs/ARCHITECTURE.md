@@ -302,6 +302,10 @@ sequenceDiagram
 
 ## 8. CI/CD GitOps with Federated Identity
 
+![DevSecOps Architecture](img/devsecops-architecture.png)
+
+*[View scalable SVG version](img/devsecops-architecture.svg)*
+
 ### 8.1 OIDC trust model
 
 GitHub Actions never holds static credentials. Each run requests a short-lived OIDC token from `token.actions.githubusercontent.com`; AWS validates it against the federated provider and `AssumeRoleWithWebIdentity` into `online-boutique-github-deploy-role`. The trust policy pins the **repo, branch, and event**:
